@@ -1,0 +1,41 @@
+# Edit this file to change what the assistant knows.
+# Format: "key": ("words that point to it", "name", "fact")
+SERVICES = {
+    "courses": (r"courses?|class|classes|training|learn", "our courses",
+        "We run practical courses, online or in person: WordPress, Digital Marketing and Graphic Design (8 weeks), SEO and Shopify (6 weeks), and AI and Automation (4 weeks)."),
+    "chatbot": (r"chat ?bots?|automation|automate|ai", "AI chatbots and automation",
+        "We build AI chatbots and automations that answer customers and save manual work."),
+    "seo": (r"seo|google ranking|rank", "SEO",
+        "Our SEO work helps your business get found when customers search on Google."),
+    "shopify": (r"shopify", "Shopify development",
+        "We build Shopify stores and themes, and help you move an existing store."),
+    "marketplace": (r"marketplace|multi ?vendor", "a multivendor marketplace",
+        "We build marketplaces where many sellers can sell, with commissions and payouts."),
+    "ecommerce": (r"e-?commerce|online (store|shop)|woocommerce|sell online", "an online store",
+        "We build online stores with WooCommerce or Shopify, with secure payments."),
+    "software": (r"software|web ?apps?|portal|dashboard|crm|erp", "custom software",
+        "We build web apps, portals and dashboards around the way you work."),
+    "mobile": (r"mobile|android|ios|iphone|apps?", "a mobile app",
+        "We build Android and iOS apps, from the idea to the app store."),
+    "uiux": (r"ui|ux|app design", "UI/UX design",
+        "We design screens that are easy to use for websites and apps."),
+    "branding": (r"logo|brand|branding|graphic design", "branding and graphic design",
+        "We design logos, brand identity, social graphics and print material."),
+    "ads": (r"ads?|advertising|ppc", "paid ads",
+        "We run paid ads on Google, Meta, TikTok and LinkedIn."),
+    "social": (r"social media|instagram|facebook", "social media marketing",
+        "We help with social media planning, content and community."),
+    "content": (r"content|articles?|blogs?|copywriting", "content writing",
+        "We write website copy, SEO articles and ad copy."),
+    "email": (r"email marketing|newsletters?", "email marketing",
+        "We set up newsletters and automatic email flows."),
+    "video": (r"video|videos|photo|photos|photography|reels", "video and photography",
+        "We make product photos, brand videos and reels."),
+    "maintenance": (r"maintenance|hosting|backup|website support", "website care and hosting",
+        "We handle website updates, backups, security and hosting."),
+    "website": (r"websites?|web site|web design|web development|wordpress", "a website",
+        "We design and build fast, mobile-friendly websites."),
+}
+
+OVERVIEW = "We help with websites and online stores, apps and software, AI chatbots and automation, marketing and design, and we also run courses."
+PROCESS = "First we have a free 30-minute consultation, then send a proposal with cost and timeline, and then we build it."
