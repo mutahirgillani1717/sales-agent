@@ -1,8 +1,14 @@
-﻿# sales-agent
+﻿# Nova - AI Sales Assistant
 
-AI sales assistant built with LangGraph, Ollama, SQLite and Streamlit
+A chatbot that answers sales questions and alerts the team by email.
 
-## Setup
-1. Install Python.
-2. Install the libraries the code imports (see requirements.txt if present).
-3. Add your own settings and data files. Private files are not uploaded.
+## Features
+- Chat interface built with Streamlit
+- Agent logic built with LangGraph, running on a local Ollama model
+- SQLite database
+- Email alerts through n8n
+
+Note: all prices in this project are demo prices.
+
+## Author
+Syed Mutahir Hussain
